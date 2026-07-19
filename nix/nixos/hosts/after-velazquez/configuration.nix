@@ -13,7 +13,7 @@
     common-hidpi
   ];
 
-  boot.kernelPackages = pkgs.linuxPackages_7_0;
+  boot.kernelPackages = pkgs.linuxPackages_7_1;
 
   boot.kernelParams = [
     "amd_pstate_epp=power"
