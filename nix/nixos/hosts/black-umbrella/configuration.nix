@@ -12,10 +12,10 @@
   ];
 
   boot = {
-    kernelPackages = pkgs.linuxPackages_7_0;
+    kernelPackages = pkgs.linuxPackages_7_1;
 
     kernelParams = [
-       # TODO: figure out what params are necessary
+      # TODO: figure out what params are necessary
     ];
   };
 
