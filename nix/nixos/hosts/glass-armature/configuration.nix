@@ -15,7 +15,7 @@ in
       common-hidpi
     ];
 
-    boot.kernelPackages = pkgs.linuxPackages_7_0;
+    boot.kernelPackages = pkgs.linuxPackages_7_3;
 
     boot.kernelParams = [
       "iommu=pt"

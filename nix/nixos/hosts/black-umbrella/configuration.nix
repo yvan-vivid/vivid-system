@@ -1,6 +1,5 @@
 # Yvan Vivid - 'black-umbrella' NixOS config
 {
-  lib,
   pkgs,
   inputs,
   ...
@@ -12,7 +11,7 @@
   ];
 
   boot = {
-    kernelPackages = pkgs.linuxPackages_7_1;
+    kernelPackages = pkgs.linuxPackages_7_3;
 
     kernelParams = [
       # TODO: figure out what params are necessary
