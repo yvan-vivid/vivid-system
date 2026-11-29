@@ -14,7 +14,7 @@
   ];
 
   boot = {
-    kernelPackages = pkgs.linuxPackages_7_0;
+    kernelPackages = pkgs.linuxPackages_7_3;
 
     kernelParams = [
       # Fix screen tearing on Surface Laptop Go
