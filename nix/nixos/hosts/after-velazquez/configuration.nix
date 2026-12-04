@@ -26,6 +26,8 @@
     trustedInterfaces = ["wg0"];
   };
 
+  services.cron.enable = true;
+
   yvan = {
     name = "after-velazquez";
     primary = "hexxiiiz";
